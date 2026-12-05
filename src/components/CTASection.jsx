@@ -87,7 +87,7 @@ const CTASection = () => {
       </CTADescription>
       <CTAButtons>
         <CTAButton
-          href="https://wa.me/919940636769"
+          href="https://wa.me/919566293322"
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -104,6 +104,7 @@ const Footer = () => {
       </FooterContent>
       <FooterBottom>
         <p>&copy; {new Date().getFullYear()} Dr. S.T. Pushpa | Kidz Clinic. All rights reserved.</p>
+        <p>Powered by Cybelinx</p>
       </FooterBottom>
     </FooterContainer>
   );
